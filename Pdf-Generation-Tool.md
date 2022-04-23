@@ -10,9 +10,6 @@ The syntax created to match this software have been highly influenced by Markdow
 Pseudo-language syntax
 ----------------------
 
-% Syntaxe hybride Latex-Markdown %
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 Notes (visible dans le pdf)             : `!>Contenu de la note<!`                              Multiligne
 Description :
 
