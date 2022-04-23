@@ -95,7 +95,7 @@ This File is intended to give an example to the future users as much as to give 
 
 ~~~~~~~~~~
 % Fichier exemple %
-~~~~~~~~~~~~~~~~~~~
+\~\~\~\~\~\~\~\~\~
 !<1>[1]- Premiere partie : Description du projet. Ce nom de partie est volontairement trop long
 ===============================================================================================
 
