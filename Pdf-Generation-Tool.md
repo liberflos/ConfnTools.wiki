@@ -93,11 +93,11 @@ Input file example
 
 This File is intended to give an example to the future users as much as to give a testing input for the developers.
 
-> % Fichier exemple %
-> ~~~~~~~~~~~~~~~~~~~
->
-> !<1>[1]- Premiere partie : Description du projet. Ce nom de partie est volontairement trop long
-> ===============================================================================================
+~~~~~~~~~~
+% Fichier exemple %
+~~~~~~~~~~~~~~~~~~~
+!<1>[1]- Premiere partie : Description du projet. Ce nom de partie est volontairement trop long
+===============================================================================================
 
 !"
 Voici la premiere partie de mon fichier. Ici j'explique comment je vais fonctionner.
