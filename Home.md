@@ -3,6 +3,6 @@ ConfNTools Wiki
 
 PGENTO
 ------
-### Preview
+### Preview [Preview]{}
 ### Input file exemple
 ### Pseudo-Language syntaxe
