@@ -1,11 +1,18 @@
 Pdf Generation Tool (PGENTO)
 ============================
 
-Preview
--------
+Brief description
+-----------------
 
-This tool have been created in the intention to give a halfway alternative between the complexity of the Latex language and the high simplicity of Markdown.  
-The syntax created to match this software have been highly influenced by Markdown itself.
+This tool is intended to give a halfway alternative to the complexity of the Latex language and the high simplicity of Markdown.  
+The syntax created to match this software have been highly influenced by Markdown itself.  
+
+
+Detailed description
+--------------------
+
+The PGENTO Language and tool, are intended to give a tool to easily write all sort of documents. The objective is to make any kind of complexity trivial, and the ability to highly customize the document to write.  
+The pseudo-language is written to make its learning as easy as possible, and its tags are selected to be the most intuitive.
 
 Pseudo-language syntax
 ----------------------
@@ -95,7 +102,7 @@ This File is intended to give an example to the future users as much as to give 
 
 ~~~~~~~~~~
 % Fichier exemple %
- ~~~~~~~~~~~~~~~~~
+\~~~~~~~~~~~~~~~~~
 !<1>[1]- Premiere partie : Description du projet. Ce nom de partie est volontairement trop long
 ===============================================================================================
 
