@@ -45,51 +45,51 @@ titre de document                       : `% Titre du Document de syntaxe %`    
                                           `~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~`  
 Description :  
 
-titre de partie                         : !<NIVEAU>[NUMEROTATION]- Texte du titre               Ligne entiere  
-                                          ======================================= Niveau 1  
-                                          --------------------------------------- Niveau 2  
-                                          _______________________________________ Niveau 3  
+titre de partie                         : `!<NIVEAU>[NUMEROTATION]- Texte du titre`             Ligne entiere  
+                                          `=======================================` Niveau 1  
+                                          `---------------------------------------` Niveau 2  
+                                          `_______________________________________` Niveau 3  
 Description :  
 NIVEAU correspond au niveau du titre, sa valeur peu aller de 0 à 99  
 NUMERO correspond au numéro du titre, sa valeur est au format "XX.[XX.]" le nombre de "[XX.]" correspond au niveau du titre  
 Le soulignement est optionnel et se limite aux 3 premiers niveaux  
 
-liste à points                          : !(*)                                                  Ligne entiere  
+liste à points                          : `!(*)`                                                Ligne entiere  
 Description :  
 
-liste numérotée                         : !NUMERO                                               Ligne entiere  
+liste numérotée                         : `!NUMERO`                                             Ligne entiere  
 Description :  
-NUMERO correspond à l'indice de la ligne  
+NUMERO correspond à l'indice de la ligne. il prend uniquement des caractères numériques  
 
-ligne horizontale                       : !---!                                                 Ligne entiere  
+ligne horizontale                       : `!---!`                                               Ligne entiere  
 Description :  
 Le nombre de "-" doit être de 3 minimum et n'a pas de limite maximale  
 
-saut de page                            : !+++!                                                 Ligne entiere  
+saut de page                            : `!+++!`                                               Ligne entiere  
 Description :  
 Le nombre de "+" doit être de 3 minimum et n'a pas de limite maximale  
 
 tableau                                 :                                                       Autre  
-![==================================================  
-%=========#============#===============#===========%  
-|         |            |               |           |  
-|         |            |               |           |  
-%=========#============#===============#===========%  
-|         |            |               |           |  
-|         |            |               |           |  
-+---------+------------+---------------+-----------+  
-|         |            |               |           |  
-|         |            |               |           |  
-|         |            |               |           |  
-####################################################  
-!]==================================================  
+`![==================================================
+%=========#============#===============#===========%
+|         |            |               |           |
+|         |            |               |           |
+%=========#============#===============#===========%
+|         |            |               |           |
+|         |            |               |           |
++---------+------------+---------------+-----------+
+|         |            |               |           |
+|         |            |               |           |
+|         |            |               |           |
+####################################################
+!]==================================================`
 Description :  
 Les balises "![" et "!]" servent à identifier le début d'un bloc contenant un ou plusieurs tableaux. La présence de caractères "=" est   optionnelle.  
 la balise "%" indique le début et la fin de la premiere ligne, permettant de délimités les points d'arret pour determiner le nombre de   colonnes.  
 la balise "#" permet de determiner le nombre de colonnes. Ainsi que la présence d'une ligne d'entête. mise en répetition, elle définie la fin   du tableau  
 la balise "+" permet de connaitre la position d'une case.  
 
-insertion d'url (image, site, etc...)   : !@                                                    Multiligne  
+insertion d'url (image, site, etc...)   : `!@`                                                    Multiligne  
 Description :  
 
 lien dans le fichier                    :                                                       Multiligne  
@@ -98,7 +98,7 @@ Description :
 Input file example
 ------------------
 
-This File is intended to give an example to the future users as much as to give a testing input for the developers.
+This File is intended to give an example for future users as much as to give a testing input for the developers.
 
 ~~~~~~~~~~
 % Fichier exemple %
