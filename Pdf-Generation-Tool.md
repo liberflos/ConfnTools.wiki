@@ -70,7 +70,8 @@ Description :
 Le nombre de "+" doit être de 3 minimum et n'a pas de limite maximale  
 
 tableau                                 :                                                       Autre  
-`![==================================================  
+~~~
+![==================================================  
 %=========#============#===============#===========%  
 |         |            |               |           |  
 |         |            |               |           |
@@ -82,7 +83,8 @@ tableau                                 :                                       
 |         |            |               |           |
 |         |            |               |           |
 ####################################################
-!]==================================================`
+!]==================================================
+~~~
 Description :  
 Les balises "![" et "!]" servent à identifier le début d'un bloc contenant un ou plusieurs tableaux. La présence de caractères "=" est   optionnelle.  
 la balise "%" indique le début et la fin de la premiere ligne, permettant de délimités les points d'arret pour determiner le nombre de   colonnes.  
