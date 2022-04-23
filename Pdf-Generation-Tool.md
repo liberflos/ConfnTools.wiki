@@ -86,10 +86,10 @@ tableau                                 :                                       
 !]==================================================
 ~~~
 Description :  
-Les balises "![" et "!]" servent à identifier le début d'un bloc contenant un ou plusieurs tableaux. La présence de caractères "=" est   optionnelle.  
-la balise "%" indique le début et la fin de la premiere ligne, permettant de délimités les points d'arret pour determiner le nombre de   colonnes.  
-la balise "#" permet de determiner le nombre de colonnes. Ainsi que la présence d'une ligne d'entête. mise en répetition, elle définie la fin   du tableau  
-la balise "+" permet de connaitre la position d'une case.  
+Les balises `![` et `!]` servent à identifier le début d'un bloc contenant un ou plusieurs tableaux. La présence de caractères *=* est   optionnelle.  
+la balise `%` indique le début et la fin de la premiere ligne, permettant de délimités les points d'arret pour determiner le nombre de   colonnes.  
+la balise `#` permet de determiner le nombre de colonnes. Ainsi que la présence d'une ligne d'entête. mise en répetition, elle définie la fin   du tableau  
+la balise `+` permet de connaitre la position d'une case.  
 
 insertion d'url (image, site, etc...)   : `!@`                                                    Multiligne  
 Description :  
