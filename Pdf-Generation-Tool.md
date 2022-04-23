@@ -90,3 +90,60 @@ Description :
 
 Input file example
 ------------------
+
+This File is intended to give an example to the future users as much as to give a testing input for the developers.
+`
+% Fichier exemple %
+~~~~~~~~~~~~~~~~~~~
+
+!<1>[1]- Premiere partie : Description du projet. Ce nom de partie est volontairement trop long
+===============================================================================================
+
+!"
+Voici la premiere partie de mon fichier. Ici j'explique comment je vais fonctionner.
+Ce paragraphe est identifie grace aux caracteres '!' et '"' dans cet ordre.
+Ce paragraphe se termineras quand le programme d'analyse rencontreras les caracteres
+'"' et '!' dans cet ordre.
+"!
+
+!" Ici le paragraphe commence sur la meme ligne que le mot cle de debut de paragraphe.
+Les paragraphes commencent avec un ecart sur la premiere ligne.
+"!
+
+!<2>[1.1]- Premiere sous partie de la premiere partie
+-----------------------------------------------------
+
+!"
+Dans cette premiere sous partie, on va introduire les traitements speciaux tels que
+le soulignement ou les caracteres italiques.
+Les portions de phrases !/en italiques/! sont precedees des caracteres '!' et '/' et suivis des caracteres '/' et '!'. Voila, la ca depasse
+Les portions !_soulignees_! sont precedees des !_caracteres_! '!' et '_' et suivis des caracteres '_' et '!'.
+Les portions !&en gras&! sont precedees des !&caracteres&! '!' et '&' et suivis des caracteres '&' et '!'.
+Il est possible de mettre en !&!/gras et italique/!&! une meme portion.
+tout comme il est possible de mettre en !&!_gras souligne_!&!.
+
+ààààààèèèèèèè
+ééééééééééééééééççççççççççççç
+"!
+
+!<2>[1.2]- deuxieme sous partie de la premiere partie
+-----------------------------------------------------
+
+!<3>[1.2.1]- Partie de niveau 3
+_______________________________
+
+!<4>[1.2.1.1]- Partie de Niveau 4
+!<4>[1.2.1.2]- Partie Deux de Niveau 4
+
+!<3>[1.1.2]- Partie 2 de niveau 3
+_______________________________
+
+!<4>[1.1.2.1]- Partie de Niveau 4
+!<4>[1.1.2.2]- Partie Deux de Niveau 4
+!<2>[1.3]- troisieme sous partie de la premiere partie
+-----------------------------------------------------
+
+
+!<1>[1]- Deuxieme partie : Quelques autres exemples
+===================================================
+`
